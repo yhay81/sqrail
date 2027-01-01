@@ -26,10 +26,10 @@
     "workerd@1.20261123.1": true
   },
   "devDependencies": {
-    "@playwright/test": "1.65.1",
-    "html-validate": "11.22.1",
-    "markdown-it": "15.0.3",
-    "prettier": "3.10.1",
-    "wrangler": "4.168.0"
+    "@playwright/test": "1.66.1",
+    "html-validate": "11.30.0",
+    "markdown-it": "15.2.2",
+    "prettier": "3.10.3",
+    "wrangler": "4.177.0"
   }
 }
